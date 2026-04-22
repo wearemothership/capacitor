@@ -42,7 +42,7 @@
   "license": "MIT",
   "devDependencies": {
     "@types/jest": "^21.1.8",
-    "appium": "^1.7.1",
+    "appium": "^3.3.0",
     "appium-doctor": "^1.4.3",
     "jest": "^21.2.1",
     "np": "^2.18.2",
